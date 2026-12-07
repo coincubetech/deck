@@ -8,7 +8,7 @@ Use the arrow buttons, arrow keys, Space, Page Up/Down, or a horizontal swipe to
 
 - The [brand guide](https://coincube.tech/brand) supplies the monochrome lockups, app icon, palette and typography. Locally served IBM Plex files include their license in `assets/fonts`.
 - The rotating Ember block and its SVG fallback come from frontend PR 150, revision `4a9c9547eacc1b70839098c7e32d077faf608a15`.
-- Desktop, Vault and Spark images use the native app’s rendered overview fixtures with synthetic wallet data. Mobile images are the home and approval screens from the 1.1.0 (51) store capture set.
+- Desktop, Vault and Spark images use the native app’s rendered overview fixtures with synthetic wallet data. Mobile’s “Approval needed” screen comes from the 1.1.0 (51) store capture set. “Approve this payment?” comes from the app’s light-mode signing review screen rendered with a synthetic transaction.
 - COINCUBE’s [public product facts](https://coincube.tech/product-facts.json) describe a prelaunch product. The deck presents the subscription model without quoting an unannounced price. The SAFE terms and planned allocations carry forward from the previous investor deck.
 
 GitHub Pages deploys the site when changes merge into `main`.
