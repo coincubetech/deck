@@ -1,29 +1,14 @@
-# COINCUBE — Sovereign Banking Deck
+# COINCUBE investor deck
 
-Investor pitch deck for [COINCUBE](https://coincube.io), served via GitHub Pages at **[deck.coincube.io](https://deck.coincube.io)**.
+The pre-seed presentation at [deck.coincube.io](https://deck.coincube.io) is a static site. Open `index.html` in a browser to present offline. All fonts and images are local.
 
-## Overview
+Use the arrow buttons, arrow keys, Space, Page Up/Down, or a horizontal swipe to navigate. Home and End jump to the first and last slides. Tap the left third of a slide to go back or tap the remaining area to advance. Select a product screenshot to open it at full resolution. Select the cover cube to pause or resume it. Reduced motion displays a still cube. A slide URL such as `index.html#vault` opens that slide directly. Browser print produces one slide per page.
 
-A single-page HTML slide deck with keyboard/swipe navigation, built for presenting COINCUBE's pre-seed raise. No build step, no dependencies — just static files.
+## Assets and copy
 
-## Usage
+- The [brand guide](https://coincube.tech/brand) supplies the monochrome lockups, app icon, palette and typography. Locally served IBM Plex files include their license in `assets/fonts`.
+- The rotating Ember block and its SVG fallback come from frontend PR 150, revision `4a9c9547eacc1b70839098c7e32d077faf608a15`.
+- Desktop, Vault and Spark images use the native app’s rendered overview fixtures with synthetic wallet data. Mobile images are the home and approval screens from the 1.1.0 (51) store capture set.
+- COINCUBE’s [public product facts](https://coincube.tech/product-facts.json) describe a prelaunch product. The deck presents the subscription model without quoting an unannounced price. The SAFE terms and planned allocations carry forward from the previous investor deck.
 
-Navigate slides with arrow keys, spacebar, or swipe on mobile. Click the left/right arrows in the nav bar, or tap the left/right thirds of the screen.
-
-## Deployment
-
-This repo is deployed automatically via GitHub Pages from the `main` branch.
-
-**DNS:** A `CNAME` record for `deck` pointing to `<org>.github.io` is required. The `CNAME` file in the repo root handles the GitHub side.
-
-## Structure
-
-```
-index.html          # The full deck (HTML + CSS + JS, self-contained)
-CNAME               # Custom domain config for GitHub Pages
-artwork/            # Referenced images only (Kage, product, favicon)
-```
-
-## PDF Export
-
-A static PDF version of the deck is maintained separately in the design repo. The export uses Playwright to render each slide at 1920x1080 with the nav bar and arrows hidden.
+GitHub Pages deploys the site when changes merge into `main`.
