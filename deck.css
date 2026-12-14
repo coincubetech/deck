@@ -108,10 +108,13 @@ figcaption { display: flex; justify-content: space-between; gap: .8rem; padding-
 .wide > h2 { max-width: 18ch; }
 .wide > .lead { max-width: 52ch; }
 table { width: 100%; border-collapse: collapse; margin-top: clamp(1.6rem, 5vh, 4rem); text-align: left; }
-td, th { padding: clamp(12px, 2vh, 25px) 1rem clamp(12px, 2vh, 25px) 0; }
+td, th { padding: clamp(12px, 2vh, 25px) 1rem clamp(12px, 2vh, 25px) 0; vertical-align: top; }
 thead th { font-weight: 400; }
 tbody { font-size: clamp(1.05rem, 1.65vw, 2rem); }
 tbody th { font-weight: 500; }
+.price { font-family: PlexMono, monospace; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.plan-note { display: block; font-family: PlexMono, monospace; font-size: .58em; font-weight: 400; color: var(--ember); margin-top: .25em; }
+.model-summary { margin-top: clamp(1.2rem, 3.2vh, 2.5rem); }
 td:last-child, th:last-child { text-align: right; }
 .amount, .terms dd, .count { font-family: PlexMono, monospace; font-variant-numeric: tabular-nums; }
 td:last-child, th:last-child { padding-right: 0; }
@@ -147,6 +150,7 @@ td:last-child, th:last-child { padding-right: 0; }
   figcaption { font-size: .66rem; }
   table { margin-top: 1.4rem; }
   td, th { padding: 12px 8px 12px 0; }
+  .price { white-space: normal; }
   tbody { font-size: .96rem; }
   .mast .label { font-size: .68rem; }
 }
