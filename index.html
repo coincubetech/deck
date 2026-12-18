@@ -36,9 +36,9 @@
       <div class="wide">
         <h2 id="problem-title">Bitcoin has an inheritance problem.</h2>
         <div class="trio">
-          <div><h3><img class="ink" src="artwork/deck/deck-problem.webp" alt="">On an exchange</h3><p>Your family depends on the exchange’s account recovery and estate procedures.</p></div>
-          <div><h3><img class="ink" src="artwork/deck/deck-keychain.webp" alt="">On your own</h3><p>Lose a key and its only backup, and a single-key wallet can stay locked forever.</p></div>
-          <div><h3><img class="ink" src="artwork/kage/kage-walking-away.webp" alt="">Across generations</h3><p>Even a well-secured wallet can become inaccessible when the only person who understands it is gone.</p></div>
+          <div><h3>On an exchange</h3><p>Your family depends on the exchange’s account recovery and estate procedures.</p></div>
+          <div><h3>On your own</h3><p>Lose a key and its only backup, and a single-key wallet can stay locked forever.</p></div>
+          <div><h3>Across generations</h3><p>Even a well-secured wallet can become inaccessible when the only person who understands it is gone.</p></div>
         </div><p class="question">Who could recover your Bitcoin if you weren’t here?</p>
       </div>
     </section>
@@ -47,7 +47,7 @@
         <h2 id="solution-title">Self-custody that survives you.</h2>
         <div class="trio path">
           <div><h3><svg aria-hidden="true" viewBox="0 0 80 70"><path d="M38 24a12 12 0 1 1-24 0 12 12 0 0 1 24 0ZM6 59v-6q0-12 20-12t20 12v6M60 39a9 9 0 1 1 1 0v18h9m-9-7h6"/></svg>Protect</h3><p>You choose which independent keys must sign to spend your savings.</p></div>
-          <div><h3><svg aria-hidden="true" viewBox="0 0 80 70"><path d="M40 4 70 19 40 34 10 19Z M10 19v30l30 15 30-15V19M40 34v30M20 14l30 15v12"/></svg>Recover</h3><p>Build a second path into your Vault in case a hardware wallet goes missing.</p></div>
+          <div><h3><svg aria-hidden="true" viewBox="0 0 80 70"><path d="M40 3l28 15.75v31.5L40 66 12 50.25v-31.5z M12 18.75l28 15.75 28-15.75M40 34.5V66"/></svg>Recover</h3><p>Build a second path into your Vault in case a hardware wallet goes missing.</p></div>
           <div><h3><svg aria-hidden="true" viewBox="0 0 80 70"><path d="M34 22a11 11 0 1 1-22 0 11 11 0 1 1 22 0ZM4 59v-8q0-12 19-12t19 12v8M68 28a9 9 0 1 1-18 0 9 9 0 1 1 18 0ZM47 45q3-3 12-3 16 0 16 11v6"/></svg>Inherit</h3><p>Your family can use its own keys once the waiting period and signature rules are met.</p></div>
         </div><p class="question">You choose the signers. COINCUBE cannot spend Vault funds on its own.</p>
       </div>
@@ -55,7 +55,7 @@
     <section id="desktop" class="slide" data-label="COINCUBE Desktop" aria-labelledby="desktop-title">
       <div class="product">
         <div><p class="eyebrow">COINCUBE Desktop</p><h2 id="desktop-title">Your Bitcoin, organized in one place.</h2><p class="body">Manage keys and set recovery rules for a multisignature <b>Vault</b> that holds long-term savings.</p><p class="body">Keep everyday payments in <b>Spark</b>.</p></div>
-        <figure><a href="assets/desktop.webp" target="_blank" rel="noopener" aria-label="Open the full Desktop overview screenshot"><img src="assets/desktop.webp" width="1440" height="900" alt="Desktop overview showing Spark and Family savings side by side"></a><figcaption>Wallet overview <span>Demo balances</span></figcaption></figure>
+        <figure><a href="assets/overview.webp" target="_blank" rel="noopener" aria-label="Open the full Desktop overview screenshot"><img src="assets/overview.webp" width="1440" height="900" alt="Desktop overview showing Spark and Family savings side by side"></a><figcaption>Wallet overview <span>Demo balances</span></figcaption></figure>
       </div>
     </section>
     <section id="mobile" class="slide" data-label="COINCUBE Mobile" aria-labelledby="mobile-title">
@@ -76,9 +76,8 @@
     </section>
     <section id="recovery" class="slide" data-label="Independent recovery" aria-labelledby="recovery-title">
       <div class="wide">
-        <h2 id="recovery-title">Could the family recover without COINCUBE?</h2>
         <div class="split">
-          <div><img class="ink" src="artwork/deck/cube-sealed.webp" alt=""></div>
+          <h2 id="recovery-title">Could the family recover without COINCUBE?</h2>
           <div class="rows">
           <div><h3>Keep a local copy</h3><p>Save the Vault descriptor, the record of its keys and spending rules. Keep signing backups separately.</p></div>
           <div><h3>Rebuild the Vault</h3><p>With the descriptor, compatible wallet software and Bitcoin network access, the family can find the funds without Connect.</p></div>
@@ -91,7 +90,7 @@
     <section id="spark" class="slide" data-label="Spark" aria-labelledby="spark-title">
       <div class="product">
         <div><p class="eyebrow">Spark · Lightning</p><h2 id="spark-title">Spend without disturbing your savings.</h2><p class="body">Pay Lightning invoices from a separate spending balance using the Breez SDK for Spark.</p><p class="body">Vault signing rules protect savings. They do not govern Spark payments.</p></div>
-        <figure><a href="assets/spark.webp" target="_blank" rel="noopener" aria-label="Open the full Spark screenshot"><img src="assets/spark.webp" alt="Spark spending wallet with a Lightning address, send and receive controls, and recent activity" width="1024" height="768"></a><figcaption>COINCUBE Desktop · Spark <span>Demo wallet</span></figcaption></figure>
+        <figure><a href="assets/spending.webp" target="_blank" rel="noopener" aria-label="Open the full Spark screenshot"><img src="assets/spending.webp" alt="Spark spending wallet with a Lightning address, send and receive controls, and recent activity" width="1440" height="900"></a><figcaption>COINCUBE Desktop · Spark <span>Demo wallet</span></figcaption></figure>
       </div>
     </section>
     <section id="market" class="slide night" data-label="Market opportunity" aria-labelledby="market-title">
@@ -182,12 +181,13 @@
     </section>
     <section id="contact" class="slide night" data-label="Contact" aria-labelledby="contact-title">
       <div class="wide contact">
-        <img class="guardian" src="artwork/kage/kage-front.webp" alt="">
         <img src="assets/lockup-dark.svg" width="170" alt="COINCUBE">
-        <h2 id="contact-title">Bitcoin you can<br>pass on.</h2>
-        <p class="lead">See the family recovery flow.</p><p class="body">Robert Allen · Founder &amp; CEO</p>
+        <div class="signoff">
+          <h2 id="contact-title">Bitcoin you can pass on.</h2>
+          <div><p class="lead">See the family recovery flow.</p><p class="body">Robert Allen · Founder &amp; CEO</p>
         <a class="contact-link" href="mailto:robert@coincube.tech">robert@coincube.tech</a>
-        <a class="site-link" href="https://coincube.tech/">coincube.tech</a>
+        <a class="site-link" href="https://coincube.tech/">coincube.tech</a></div>
+        </div>
       </div>
     </section>
   </main>

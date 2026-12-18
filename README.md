@@ -6,9 +6,11 @@ Use the arrow buttons, arrow keys, Space, Page Up/Down, or a horizontal swipe to
 
 ## Assets and copy
 
-- The [brand guide](https://coincube.tech/brand) supplies the monochrome lockups, app icon, palette and typography. Locally served IBM Plex files include their license in `assets/fonts`.
+- The [production website](https://coincube.tech) supplies the monochrome lockups, app icon, palette and typography. Locally served IBM Plex files include their license in `assets/fonts`.
 - The rotating Ember block and its SVG fallback come from frontend PR 150, revision `4a9c9547eacc1b70839098c7e32d077faf608a15`.
-- Desktop, Vault and Spark images use the native app’s rendered overview fixtures with synthetic wallet data. Mobile’s “Approval needed” screen comes from the 1.1.0 (51) store capture set. “Approve this payment?” comes from the app’s light-mode signing review screen rendered with a synthetic transaction.
+- Desktop and Spark use the production site’s dark overview and Spark captures from frontend revision `e6555702935ab7bde20287b73c172f764d1d44b4`. Vault uses the native app’s rendered overview fixture. All balances are synthetic. Mobile’s “Approval needed” screen comes from the 1.1.0 (51) store capture set. “Approve this payment?” comes from the app’s light-mode signing review screen rendered with a synthetic transaction.
+
+Historical artwork remains in place for archival use. Keep presentation assets in `assets/` and exclude the historical collection from investor exports.
 
 ## Review and export
 

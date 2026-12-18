@@ -12,6 +12,9 @@ async function check(page) {
   const url = pathToFileURL(resolve('index.html')).href;
   await page.goto(url);
   await page.evaluate(() => document.fonts.ready);
+  for (const file of ['index.html', 'deck.css', 'deck.js', 'assets/ember.js']) {
+    assert.doesNotMatch(readFileSync(file, 'utf8'), /artwork\/|\b(?:samurai|kage|tenshu|sumi-e)\b/i);
+  }
   const ids = await page.locator('section').evaluateAll(nodes => nodes.map(n => n.id));
   assert.equal(new Set(ids).size, 16);
   const active = async id => {
