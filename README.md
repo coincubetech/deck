@@ -9,6 +9,16 @@ Use the arrow buttons, arrow keys, Space, Page Up/Down, or a horizontal swipe to
 - The [brand guide](https://coincube.tech/brand) supplies the monochrome lockups, app icon, palette and typography. Locally served IBM Plex files include their license in `assets/fonts`.
 - The rotating Ember block and its SVG fallback come from frontend PR 150, revision `4a9c9547eacc1b70839098c7e32d077faf608a15`.
 - Desktop, Vault and Spark images use the native app’s rendered overview fixtures with synthetic wallet data. Mobile’s “Approval needed” screen comes from the 1.1.0 (51) store capture set. “Approve this payment?” comes from the app’s light-mode signing review screen rendered with a synthetic transaction.
-- COINCUBE’s [public product facts](https://coincube.tech/product-facts.json) describe a prelaunch product. The deck presents the Founding Member Estate pricing ($5/mo or $50/yr, locked while subscribed, with Pro hidden at launch) and the Year-1 dual-engine revenue model alongside the carried-forward SAFE terms and planned allocations.
 
-GitHub Pages deploys the site when changes merge into `main`.
+## Review and export
+
+Run `npm install`, `npx playwright install chromium` and `npm test`. Set CHROME to an existing Chromium executable to use it instead. No dependencies are needed to present. Print in Chromium using the stylesheet’s page size with headers and footers off. Review all 16 pages. GitHub Pages deploys pushes to main.
+
+## Evidence reviewed 18 December 2026
+
+- [Product facts](https://coincube.tech/product-facts.json), [Mobile](https://coincube.tech/mobile), [security](https://coincube.tech/security) and [Connect](https://coincube.tech/connect) describe the signing boundary. Desktop source is public. Connect is closed source. Mobile is in beta. Connect can see metadata and some extended public keys. Encrypted storage does not ensure transaction privacy.
+- [Desktop](https://github.com/coincubetech/coincube-desktop) README and docs/USAGE.md describe alternative keys, relative block delays and refreshing outputs. The example rounds block times at ten minutes per block. Whoever meets a path can spend even while the owner is alive. A local recovery requires usable signers and wallet configuration. A hosted copy alone depends on Connect.
+- [Pricing](https://coincube.tech/pricing) describes Free and Estate, invitation rights, continuous coverage, the introductory window and retrieval conditions. Only subscriptions count toward modeled ARR. The founding cohort size is a scenario assumption.
+- Compare [Casa](https://docs.casa.io/wealth-security-protocol/chosen-features/inheritance), [Nunchuk](https://nunchuk.io/howtoclaim), [Unchained](https://help.unchained.com/unchained-inheritance-materials), [Liana](https://wizardsardine.com/blog/what-is-liana/) and [Sparrow](https://sparrowwallet.com/features/). These are selected capabilities, not an exhaustive feature comparison.
+- [River’s adoption research](https://river.com/learn/files/river-bitcoin-adoption-report-2025.pdf) estimates ownership and self-custody. [Cerulli’s forecast](https://www.cerulli.com/press-releases/cerulli-anticipates-124-trillion-in-wealth-will-transfer-through-2048) spans asset classes. Neither measures households willing to buy Estate. The scale scenarios use annual list price only.
+- [Satlantis team](https://www.satlantis.io/about) and [Itron’s June 2024 filing](https://www.sec.gov/Archives/edgar/data/780571/000078057124000043/itri-20240630.htm) provide company background. Role dates, projections, budget and runway come from the founder brief.
