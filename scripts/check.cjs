@@ -68,8 +68,16 @@ async function check(page) {
   const numbers = s => s.replaceAll(',', '').match(/\d+/g).map(Number);
   const years = (await page.locator('.arr > div').evaluateAll(rows =>
     rows.map(row => Array.from(row.children, el => el.textContent).join(' ')))).map(numbers);
-  assert.deepEqual(years, [[2027,500,25000,500,0],[2028,1650,180000,1000,650],[2029,4500,750000,1000,3500]]);
-  for (const [,total,arr,early,standard] of years) {
+  assert.deepEqual(years, [[2027,500,25000,500,0],[2028,1650,255000,500,1150],[2029,4500,825000,500,4000]]);
+  assert.match(await page.textContent('#plans'), /first 500 paying households/);
+  assert.match(await page.textContent('#outlook'), /\$21,250 a month/);
+  assert.doesNotMatch(await page.textContent('#deck'), /demo wallet/i);
+  assert.equal(await page.locator('#contact img').count(), 0);
+  const bars = await page.locator('.arr i').evaluateAll(nodes => nodes.map(n =>
+    ['--width', '--founding'].map(prop => parseFloat(n.style.getPropertyValue(prop)))));
+  for (const [i, [,total,arr,early,standard]] of years.entries()) {
+    assert.ok(Math.abs(bars[i][0] - 100 * arr / years.at(-1)[2]) < 0.00001);
+    assert.ok(Math.abs(bars[i][1] - 100 * early * 50 / arr) < 0.00001);
     assert.equal(early + standard, total);
     assert.equal(early * 50 + standard * 200, arr);
   }

@@ -228,12 +228,12 @@ figure img { border-radius: 12px; box-shadow: 0 10px 30px #16171612; }
 .split h3::before { margin-right: 1em; }
 .split h2 { font-size: clamp(2rem, 4.65vw, 5.6rem); }
 #recovery .note { border-top: 1px solid var(--rule); padding-top: 1em; }
-.signoff { display: grid; align-items: end; grid-template-columns: 1.2fr 1fr; gap: 4vw; margin-top: 5vh; }
-.signoff > div { border-top: 1px solid var(--rule); }
+#vault > .note { width: 100%; max-width: 1750px; margin-inline: auto; }
+.signoff { text-align: center; }
+.signoff :is(.lead, .body, .contact-link) { margin-inline: auto; }
 .signoff .lead { margin-top: .8em; }
 .signoff .contact-link { font-size: clamp(1.2rem, 2.25vw, 2.6rem); margin-top: .85em; }
 @media screen and (max-width: 760px) {
-  .signoff { grid-template-columns: 1fr; gap: 2em; }
   .phones img { border-radius: 1rem; }
   #problem h3::before { display: inline; margin-right: 1em; }
   #problem .trio > div { padding-top: .7em; }
