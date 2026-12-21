@@ -22,8 +22,9 @@
       <div class="cover-layout">
         <div>
           <img class="print-lockup" src="assets/lockup-dark.svg" alt="COINCUBE" width="154" height="25">
+          <span class="print-lockup label">Pre-seed 2027</span>
           <h1 id="title">Bitcoin you can pass on.</h1>
-          <p class="lead">Hold your own keys, plan for your family, and pay with Bitcoin.</p>
+          <p class="lead">Protect your savings today. Prepare your family for tomorrow.</p>
         </div>
         <button id="hero-cube-toggle" type="button" aria-label="Cube animation unavailable" aria-controls="hero-cube" disabled>
           <img id="hero-cube-fallback" src="assets/ember.svg" width="480" height="480" alt="">
@@ -32,83 +33,160 @@
       </div>
     </section>
     <section id="problem" class="slide" data-label="The problem" aria-labelledby="problem-title">
-      <div class="essay">
-        <h2 id="problem-title">Who controls ‘Your’ Bitcoin?</h2>
-        <div class="rows">
-          <div><h3>On an exchange</h3><p>The exchange controls withdrawals. Your family depends on its account recovery process.</p></div>
-          <div><h3>With a single key</h3><p>You control the funds. If the key and its backup are lost, even an heir who knows about the Bitcoin can’t spend it.</p></div>
-          <div><h3>With a recovery plan</h3><p>You can choose who holds recovery keys and when those keys can be used.</p></div>
-        </div>
+      <div class="wide">
+        <h2 id="problem-title">Bitcoin has an inheritance problem.</h2>
+        <div class="trio">
+          <div><h3>On an exchange</h3><p>Your family depends on the exchange’s account recovery and estate procedures.</p></div>
+          <div><h3>On your own</h3><p>Lose a key and its only backup, and a single-key wallet can stay locked forever.</p></div>
+          <div><h3>Across generations</h3><p>Even a well-secured wallet can become inaccessible when the only person who understands it is gone.</p></div>
+        </div><p class="question">Who could recover your Bitcoin if you weren’t here?</p>
+      </div>
+    </section>
+    <section id="solution" class="slide night" data-label="The solution" aria-labelledby="solution-title">
+      <div class="wide">
+        <h2 id="solution-title">Self-custody that survives you.</h2>
+        <div class="trio path">
+          <div><h3><svg aria-hidden="true" viewBox="0 0 80 70"><path d="M38 24a12 12 0 1 1-24 0 12 12 0 0 1 24 0ZM6 59v-6q0-12 20-12t20 12v6M60 39a9 9 0 1 1 1 0v18h9m-9-7h6"/></svg>Protect</h3><p>You choose which independent keys must sign to spend your savings.</p></div>
+          <div><h3><svg aria-hidden="true" viewBox="0 0 80 70"><path d="M40 3l28 15.75v31.5L40 66 12 50.25v-31.5z M12 18.75l28 15.75 28-15.75M40 34.5V66"/></svg>Recover</h3><p>Set up a recovery path in case you lose a hardware wallet or pass away.</p></div>
+          <div><h3><svg aria-hidden="true" viewBox="0 0 80 70"><path d="M34 22a11 11 0 1 1-22 0 11 11 0 1 1 22 0ZM4 59v-8q0-12 19-12t19 12v8M68 28a9 9 0 1 1-18 0 9 9 0 1 1 18 0ZM47 45q3-3 12-3 16 0 16 11v6"/></svg>Inherit</h3><p>Your family can sign with their own keys once the timelock expires.</p></div>
+        </div><p class="question">You choose the signers. COINCUBE cannot spend Vault funds on its own.</p>
       </div>
     </section>
     <section id="desktop" class="slide" data-label="COINCUBE Desktop" aria-labelledby="desktop-title">
       <div class="product">
-        <div><h2 id="desktop-title">COINCUBE Desktop</h2><p class="lead">Two wallets share one overview. Keep long-term savings in Vault and a spending balance in Spark.</p></div>
-        <figure><a href="assets/desktop.webp" target="_blank" rel="noopener" aria-label="Open the full Desktop overview screenshot"><img src="assets/desktop.webp" width="1440" height="900" alt="Desktop overview showing Spark and Family savings side by side"></a><figcaption>Wallet overview <span>Demo balances</span></figcaption></figure>
-      </div>
-    </section>
-    <section id="vault" class="slide night" data-label="Vault" aria-labelledby="vault-title">
-      <div class="product">
-        <div><h2 id="vault-title">Vault</h2><p class="lead">Set the rules for your savings.</p><p class="body">Choose which keys must sign a spend. A time-locked recovery path lets designated keyholders act once the waiting period has elapsed.</p></div>
-        <figure><a href="assets/vault.webp" target="_blank" rel="noopener" aria-label="Open the full Vault screenshot"><img src="assets/vault.webp" width="1024" height="768" alt="Vault overview with a recovery countdown and a transaction awaiting signatures"></a><figcaption>COINCUBE Desktop · Vault <span>Demo wallet</span></figcaption></figure>
+        <div><p class="eyebrow">COINCUBE Desktop</p><h2 id="desktop-title">Your Bitcoin, organized in one place.</h2><p class="body">Manage keys and set recovery rules for a multisignature <b>Vault</b> that holds long-term savings.</p><p class="body">Keep everyday payments in <b>Spark</b>.</p></div>
+        <figure><a href="assets/overview.webp" target="_blank" rel="noopener" aria-label="Open the full Desktop overview screenshot"><img src="assets/overview.webp" width="1440" height="900" alt="Desktop overview showing Spark and Family savings side by side"></a><figcaption>Wallet overview</figcaption></figure>
       </div>
     </section>
     <section id="mobile" class="slide" data-label="COINCUBE Mobile" aria-labelledby="mobile-title">
       <div class="product mobile-product">
-        <div><h2 id="mobile-title">COINCUBE Mobile</h2><p class="lead">A family member can hold a signing key on their phone.</p><p class="body">When a Vault transaction needs that key, the signer can review the request and approve it from the app.</p></div>
+        <div><p class="eyebrow">COINCUBE Mobile · Beta</p><h2 id="mobile-title">Bring your family into the recovery plan.</h2><p class="body">An invited keyholder keeps a signing key on their phone, reviews the outputs and fee, and can approve or reject each request.</p><p class="body">Invited signers participate for free.</p></div>
         <figure><div class="phones">
           <a href="assets/mobile-approval-light.webp" target="_blank" rel="noopener" aria-label="Open the Approval needed screenshot"><img src="assets/mobile-approval-light.webp" alt="Approval needed on COINCUBE Mobile, with one request waiting for review" width="540" height="1174"></a>
           <a href="assets/mobile-review-light.webp" target="_blank" rel="noopener" aria-label="Open the payment approval screenshot"><img src="assets/mobile-review-light.webp" alt="Approve this payment? The signer reviews the outputs and network fee before choosing Reject or Approve." width="780" height="1688"></a>
-        </div><figcaption>Mobile signing companion <span>Demo account</span></figcaption></figure>
+        </div><figcaption>Mobile signing companion</figcaption></figure>
+      </div>
+    </section>
+    <section id="vault" class="slide night" data-label="Vault" aria-labelledby="vault-title">
+      <div class="product">
+        <div><p class="eyebrow">Vault · Example policy</p><h2 id="vault-title">Define the rules for today and tomorrow.</h2><p class="body"><b>Today</b> · The owner signs with any 2 of 3 keys.</p><p class="body"><b>52,000 blocks · ~12 months</b> · The family can recover the funds with any 2 of 3 family keys.</p><p class="body"><b>65,000 blocks · ~15 months</b> · A separate emergency key can also spend alone.</p></div>
+        <figure><a href="assets/vault.webp" target="_blank" rel="noopener" aria-label="Open the full Vault screenshot"><img src="assets/vault.webp" width="1024" height="768" alt="Vault overview with a recovery countdown and a transaction awaiting signatures"></a><figcaption>COINCUBE Desktop · Vault</figcaption></figure>
+      </div>
+      <p class="note">Each coin ages in blocks. Spending it to a fresh output resets the clock.</p>
+    </section>
+    <section id="recovery" class="slide" data-label="Independent recovery" aria-labelledby="recovery-title">
+      <div class="wide">
+        <div class="split">
+          <h2 id="recovery-title">Could the family recover without COINCUBE?</h2>
+          <div class="rows">
+          <div><h3>Keep a local copy</h3><p>Save the Vault descriptor, the record of its keys and spending rules. Keep signing backups separately.</p></div>
+          <div><h3>Rebuild the Vault</h3><p>With the descriptor, compatible wallet software and Bitcoin network access, the family can find the funds without Connect.</p></div>
+          <div><h3>Sign when eligible</h3><p>The family still needs enough working keys and must wait for the timelock.</p></div>
+        </div>
+        </div>
+        <p class="note"><a href="https://coincube.tech/connect" target="_blank" rel="noopener">Connect</a> is optional. Hosted retrieval requires the service.</p>
       </div>
     </section>
     <section id="spark" class="slide" data-label="Spark" aria-labelledby="spark-title">
       <div class="product">
-        <div><h2 id="spark-title">Spark</h2><p class="lead">Pay from your spending balance.</p><p class="body">Send and receive Bitcoin over Lightning. Spark keeps payment activity together, so everyday spending is separate from the family Vault.</p></div>
-        <figure><a href="assets/spark.webp" target="_blank" rel="noopener" aria-label="Open the full Spark screenshot"><img src="assets/spark.webp" alt="Spark spending wallet with a Lightning address, send and receive controls, and recent activity" width="1024" height="768"></a><figcaption>COINCUBE Desktop · Spark <span>Demo wallet</span></figcaption></figure>
+        <div><p class="eyebrow">Spark · Lightning</p><h2 id="spark-title">Spend without disturbing your savings.</h2><p class="body">Pay Lightning invoices from a separate Spark balance. Vault signing rules apply only to savings.</p><p class="body">Eligible USDB balances can earn <a href="https://www.spark.money/glossary/usdb-stablecoin" target="_blank" rel="noopener">3.5%–6% APY</a> in variable rewards, paid daily in sats directly to your Spark wallet.</p></div>
+        <figure><a href="assets/spending.webp" target="_blank" rel="noopener" aria-label="Open the full Spark screenshot"><img src="assets/spending.webp" alt="Spark spending wallet with a Lightning address, send and receive controls, and recent activity" width="1440" height="900"></a><figcaption>COINCUBE Desktop · Spark</figcaption></figure>
       </div>
     </section>
-    <section id="market" class="slide night" data-label="Launch market" aria-labelledby="market-title">
-      <div class="essay">
-        <h2 id="market-title">Starting with U.S. Bitcoin holders.</h2>
-        <div class="rows">
-          <div><h3>First customer</h3><p>A holder with savings to protect and someone they want to leave them to.</p></div>
-          <div><h3>Reason to switch</h3><p>A household can move beyond a single seed backup and give a second person a defined recovery role.</p></div>
-          <div><h3>What to validate</h3><p>Can the owner set up a Vault and can a family member rehearse recovery with their own device?</p></div>
-        </div>
-      </div>
-    </section>
-    <section id="plans" class="slide" data-label="Business model" aria-labelledby="plans-title">
+    <section id="market" class="slide night" data-label="Market opportunity" aria-labelledby="market-title">
       <div class="wide">
-        <h2 id="plans-title">What families pay for</h2>
-        <p class="lead">Spark and a multisignature Vault are free. Founding Member Estate subscriptions unlock Connect recovery, family coordination, and duress protection — with Marketplace transaction revenue targeted for Q1 2027.</p>
-        <table><caption class="sr">Connect features, Founding Member pricing, and Cube limits by plan</caption><thead><tr><th>Plan</th><th>Price</th><th>Included features</th><th>Cubes per network</th></tr></thead>
-        <tbody><tr><th scope="row">Free</th><td class="price">$0</td><td>Spark, a multisignature Vault, local Recovery Kit, and recovery alerts</td><td>1</td></tr>
-        <tr><th scope="row">Estate<span class="plan-note">Founding Member</span></th><td class="price">$5/mo · $50/yr</td><td>Connect Recovery Kit storage, collaborative keyholder invitations, inheritance escrow, and duress protection. Founding rate locked while subscribed; planned standard rate $20/mo ($200/yr) after the founding cohort.</td><td>Up to 10</td></tr></tbody></table>
-        <div class="allocation model-summary"><h3>Year-1 revenue model · ~$50K exit ARR target</h3><p><b>Engine 1 (Connect):</b> ~450 Founding Members (~$23K ARR at $52 blended) · <b>Engine 2 (Marketplace, Q1 2027):</b> ~$27K ARR (~1% net spread on $2.7M run-rate volume) · Optional white-glove onboarding upside.</p></div>
+        <h2 id="market-title">Who will pay for Bitcoin inheritance?</h2>
+        <div class="pair">
+          <div><h3>Start with U.S. households</h3><p>One person manages the family’s Bitcoin. Their dependents couldn’t restore the wallet alone. Estate lets the owner invite them into the plan.</p><p>Next, reach other English-speaking markets where available and permitted.</p></div>
+          <div><h3>Paying households × $200 a year</h3><div class="bars scale">
+          <div><span>10,000</span><i style="--width:10%"></i><b>$2M</b></div>
+          <div><span>25,000</span><i style="--width:25%"></i><b>$5M</b></div>
+          <div><span>50,000</span><i style="--width:50%"></i><b>$10M</b></div>
+          <div><span>100,000</span><i style="--width:100%"></i><b>$20M</b></div>
+        </div></div></div>
+        <p class="note">Illustrative annual Estate subscriptions at standard pricing, before discounts, churn or other adjustments. These scenarios show scale, not current sales or a market estimate.</p>
       </div>
     </section>
-    <section id="founder" class="slide night" data-label="Founder" aria-labelledby="founder-title">
-      <div class="essay">
-        <div><h2 id="founder-title">Robert Allen</h2><p class="lead">Founder &amp; CEO</p></div>
-        <div class="rows"><div><h3>COINCUBE</h3><p>Lead Developer. Designed Vault’s multisignature and inheritance architecture.</p></div>
-        <div><h3><a href="https://satlantis.io/" target="_blank" rel="noopener">Satlantis</a></h3><p>Co-founded the company in 2024 and helped raise over $1 million in venture funding.</p></div>
-        <div><h3>Elpis Squared</h3><p>Lead developer from 2021 to 2024. Itron acquired Elpis Squared for <a href="https://www.spokanejournal.com/articles/15833-itron-acquires-elpis-squared-for-35-million" target="_blank" rel="noopener">$35 million</a>.</p></div></div>
+    <section id="competition" class="slide" data-label="Competitive landscape" aria-labelledby="competition-title">
+      <div class="wide">
+        <h2 id="competition-title">A different approach to Bitcoin inheritance.</h2>
+        <div class="compare">
+          <div><b><a href="https://docs.casa.io/wealth-security-protocol/chosen-features/inheritance" target="_blank" rel="noopener">Casa</a></b><span>Recipients request access to unlock an inheritance key in the app.</span></div>
+          <div><b><a href="https://nunchuk.io/howtoclaim" target="_blank" rel="noopener">Nunchuk</a></b><span>Heirs can claim with service assistance or recover independently, depending on the package.</span></div>
+          <div><b><a href="https://help.unchained.com/unchained-inheritance-materials" target="_blank" rel="noopener">Unchained</a></b><span>A guided protocol connects key succession with estate documents and legal title.</span></div>
+          <div><b><a href="https://wizardsardine.com/blog/what-is-liana/" target="_blank" rel="noopener">Liana</a></b><span>Owners set alternative spending paths using relative Bitcoin timelocks.</span></div>
+          <div><b><a href="https://sparrowwallet.com/features/" target="_blank" rel="noopener">Sparrow</a></b><span>Hands-on users can build and edit their own multisignature wallets.</span></div>
+          <div><b><a href="https://coincube.tech/pricing" target="_blank" rel="noopener">COINCUBE</a></b><span>Families combine timed Vault recovery, free mobile signers and optional encrypted backup hosting.</span></div>
+</div>
+        <p class="note">Selected approaches · Product names link to provider documentation · 18 December 2026</p>
       </div>
     </section>
-    <section id="round" class="slide" data-label="Pre-seed round" aria-labelledby="round-title">
-      <div class="essay round">
-        <div><h2 id="round-title"><span class="amount">$500K</span> pre-seed round</h2><p class="lead">A SAFE to fund growth, engineering, and operations.</p></div>
-        <div><dl class="terms"><div><dt>Valuation cap</dt><dd>$3M</dd></div><div><dt>Discount</dt><dd>20%</dd></div><div><dt>Minimum close</dt><dd>$300K</dd></div></dl>
-        <div class="allocation"><h3>Planned use of funds</h3><p>Growth <b>50%</b> · Engineering <b>35%</b> · Operations <b>15%</b></p></div></div>
+    <section id="plans" class="slide night" data-label="Business model" aria-labelledby="plans-title">
+      <div class="wide">
+        <h2 id="plans-title">Free to secure. Paid to coordinate.</h2>
+        <div class="pair">
+          <div><h3>Free</h3><strong>$0</strong><p>Use Spark, build a multisig Vault, sign with hardware wallets and recover from local backups.</p><p>Join another Vault as an invited signer at no charge.</p></div>
+          <div><h3>Estate · Founding Member</h3><strong>$50/year <small>or $5/month</small></strong><p>Back up each Cube with its own encrypted Cube Recovery Kit on Connect. Invite keyholders and share recovery material with heirs. Up to 10 Cubes and 10 personal mobile keys per network.</p><p>Planned standard rate · $200/year or $20/month</p></div>
+        </div>
+        <p class="note"><a href="https://coincube.tech/pricing" target="_blank" rel="noopener">Launch terms</a> · Accounts created in the first 30 days get 180 days of Estate free. The first 500 paying households keep the founding rate while continuously subscribed. Hosted retrieval fees may apply after coverage ends.</p>
+      </div>
+    </section>
+    <section id="distribution" class="slide" data-label="Distribution strategy" aria-labelledby="distribution-title">
+      <div class="wide">
+        <h2 id="distribution-title">Trust is the foundation of adoption.</h2>
+        <div class="trio">
+          <div><h3>Earn technical trust</h3><p>Commission independent reviews. Publish findings and fixes alongside Desktop source and a vulnerability reporting process.</p></div>
+          <div><h3>Show recovery working</h3><p>Work with educators and hardware wallet communities to run workshops. Demonstrate a restore with Connect offline.</p></div>
+          <div><h3>Bring in the household</h3><p>Invite family members to sign for free. Give them a recovery rehearsal they can repeat and share with another household.</p></div>
+        </div>
+        <p class="note">Planned acquisition tests · Track completed recovery rehearsals, paid conversions after the offer and household referrals.</p>
+      </div>
+    </section>
+    <section id="outlook" class="slide night" data-label="Financial outlook" aria-labelledby="outlook-title">
+      <div class="wide">
+        <h2 id="outlook-title">A capital-efficient path to sustainability.</h2>
+        <p class="question">Year-end subscription ARR targets</p>
+        <div class="arr">
+          <div><h3>2027</h3><span>500 paying households</span><i style="--width:3.03030%;--founding:100.00000%"></i><b>$25,000</b><small>500 founding · 0 standard</small></div>
+          <div><h3>2028</h3><span>1,650 paying households</span><i style="--width:30.90909%;--founding:9.80392%"></i><b>$255,000</b><small>500 founding · 1,150 standard</small></div>
+          <div><h3>2029</h3><span>4,500 paying households</span><i style="--width:100.00000%;--founding:3.03030%"></i><b>$825,000</b><small>500 founding · 4,000 standard</small></div>
+        </div>
+        <p class="key"><b>Founding</b> $50/year &nbsp; · &nbsp; Standard $200/year</p>
+        <p class="note">Active paid households net of churn. Excludes trials and free users. Assumes all 500 founding households renew and new subscribers pay the standard rate. ARR measures run rate, not recognized revenue.</p>
+        <p class="note">At the 2028 mix, $255,000 ARR equals $21,250 a month before costs.</p>
+      </div>
+    </section>
+    <section id="founder" class="slide" data-label="Founder" aria-labelledby="founder-title">
+      <div class="wide">
+        <h2 id="founder-title">Robert Allen</h2>
+        <div class="pair"><div><h3>Founder &amp; CEO</h3><p>As a husband, father and Bitcoin holder, Robert wanted his family to be able to recover their savings without becoming wallet experts.</p></div><div class="rows">
+          <div><h3>COINCUBE</h3><p>As lead developer, Robert designed the Vault multisignature and inheritance architecture.</p></div>
+          <div><h3>Satlantis</h3><p>Co-founded the <a href="https://www.satlantis.io/about" target="_blank" rel="noopener">Bitcoin events platform</a> in 2024.</p></div>
+          <div><h3>Elpis Squared</h3><p>Lead developer from 2021 to 2024. <a href="https://www.sec.gov/Archives/edgar/data/780571/000078057124000043/itri-20240630.htm" target="_blank" rel="noopener">Itron acquired the company in 2024</a>.</p></div>
+        </div></div>
+      </div>
+    </section>
+    <section id="round" class="slide night" data-label="Pre-seed round" aria-labelledby="round-title">
+      <div class="wide">
+        <h2 id="round-title">Raising $400K in pre-seed financing.</h2>
+        <p class="question">30–36 months of planned runway to test security, demand and repeatable distribution.</p><div class="bars funds">
+          <div><span>Product and engineering</span><i style="--width:35%"></i><b>35% · $140,000</b></div>
+          <div><span>Independent security and verification</span><i style="--width:25%"></i><b>25% · $100,000</b></div>
+          <div><span>Distribution and partnerships</span><i style="--width:15%"></i><b>15% · $60,000</b></div>
+          <div><span>Legal, infrastructure and operations</span><i style="--width:15%"></i><b>15% · $60,000</b></div>
+          <div><span>Contingency reserve</span><i style="--width:10%"></i><b>10% · $40,000</b></div>
+        </div>
+        <p class="note">The $100,000 security budget covers planned Desktop, Mobile, Connect and inheritance reviews, disclosure and bounties, remediation and independent retesting.</p>
       </div>
     </section>
     <section id="contact" class="slide night" data-label="Contact" aria-labelledby="contact-title">
       <div class="wide contact">
-        <h2 id="contact-title">See the family<br>recovery flow.</h2>
-        <p class="lead">Contact Robert Allen for a walkthrough.</p>
+        <div class="signoff">
+          <h2 id="contact-title">Bitcoin you can pass on.</h2>
+          <div><p class="lead">See the family recovery flow.</p><p class="body">Robert Allen · Founder &amp; CEO</p>
         <a class="contact-link" href="mailto:robert@coincube.tech">robert@coincube.tech</a>
-        <a class="site-link" href="https://coincube.tech/">coincube.tech</a>
+        <a class="site-link" href="https://coincube.tech/">coincube.tech</a></div>
+        </div>
       </div>
     </section>
   </main>
