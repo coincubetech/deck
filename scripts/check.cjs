@@ -71,7 +71,22 @@ async function check(page) {
   assert.deepEqual(years, [[2027,500,25000,500,0],[2028,1650,255000,500,1150],[2029,4500,825000,500,4000]]);
   assert.match(await page.textContent('#plans'), /first 500 paying households/);
   assert.match(await page.textContent('#outlook'), /\$21,250 a month/);
-  assert.doesNotMatch(await page.textContent('#deck'), /demo wallet/i);
+  assert.doesNotMatch(await page.textContent('#deck'), /demo (wallet|balances|account)/i);
+  for (const file of ['assets/ember.svg', 'assets/icon.svg']) {
+    assert.match(readFileSync(file, 'utf8'), /clip-path="url\(#cc-light-block\)"/);
+  }
+  for (const id of ['desktop', 'mobile', 'vault', 'spark']) {
+    await page.goto(url + '#' + id);
+    await active(id);
+    const offset = await page.locator('#' + id + ' figure').evaluate(figure => {
+      const images = [...figure.querySelectorAll('img')].map(img => img.getBoundingClientRect());
+      const range = document.createRange();
+      range.selectNodeContents(figure.querySelector('figcaption'));
+      const label = range.getBoundingClientRect();
+      return (label.left + label.right - images[0].left - images.at(-1).right) / 2;
+    });
+    assert.ok(Math.abs(offset) < 1, id + ' caption offset ' + offset);
+  }
   assert.equal(await page.locator('#contact img').count(), 0);
   const bars = await page.locator('.arr i').evaluateAll(nodes => nodes.map(n =>
     ['--width', '--founding'].map(prop => parseFloat(n.style.getPropertyValue(prop)))));

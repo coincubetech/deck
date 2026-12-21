@@ -79,6 +79,7 @@
 		visible.sort(function (a, b) {
 			return a.normal.z - b.normal.z;
 		});
+		var silhouette = new Path2D();
 		visible.forEach(function (item) {
 			var points = item.face.v.map(function (i) {
 				return { x: (12 + projected[i].x * K) * 20, y: (12 - projected[i].y * K) * 20 };
@@ -106,14 +107,15 @@
 				gradient.addColorStop(0, mix([243, 130, 29], [176, 83, 10], shade));
 				gradient.addColorStop(1, mix([223, 108, 12], [138, 64, 6], shade));
 			}
-			context.beginPath();
+			var facePath = new Path2D();
 			points.forEach(function (p, i) {
-				if (i) context.lineTo(p.x, p.y);
-				else context.moveTo(p.x, p.y);
+				if (i) facePath.lineTo(p.x, p.y);
+				else facePath.moveTo(p.x, p.y);
 			});
-			context.closePath();
+			facePath.closePath();
+			silhouette.addPath(facePath);
 			context.fillStyle = gradient;
-			context.fill();
+			context.fill(facePath);
 		});
 		// Only shared, visible edges catch the cream highlight; no wireframe outline.
 		var edges = {};
@@ -125,6 +127,9 @@
 				else edges[key] = { a: a, b: b, count: 1 };
 			});
 		});
+		// Keep the round highlight caps inside the projected block at every angle.
+		context.save();
+		context.clip(silhouette);
 		context.strokeStyle = 'rgba(255,241,227,0.55)';
 		context.lineWidth = 2;
 		context.lineCap = 'round';
@@ -138,6 +143,7 @@
 			context.lineTo((12 + b.x * K) * 20, (12 - b.y * K) * 20);
 			context.stroke();
 		});
+		context.restore();
 	}
 	var reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
 	var paused = false,
